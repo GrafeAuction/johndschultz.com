@@ -41,4 +41,4 @@ The question for any business is: which parts of your process genuinely require 
 - The real moat might not be the full-service model. It might be the trust, compliance, and settlement infrastructure that social platforms haven't built. Could we license that layer to self-serve sellers?
 - How does this connect to the auctioneer identity question? If we enable self-serve sellers on our platform, are they auctioneers? Are we?
 
-Related: [The Silent Switch](/thoughts/the-silent-switch/)
+Related: [The Silent Switch](/thoughts/the-silent-switch/), [Overbuilt Into a Noise Machine](/thoughts/overbuilt-into-a-noise-machine/)

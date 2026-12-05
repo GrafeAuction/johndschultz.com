@@ -47,3 +47,5 @@ The CE course research covers the tools and trends well enough. But does it incl
 There's also a tension between the "AI assists, you decide" framing (which puts the human in control) and the memory bug insight (which shows the AI quietly making decisions without anyone noticing). The first is aspirational. The second is operational. The course probably needs both.
 
 And the consulting card asks whether I've documented the "why" behind my systems. The teaching version of that question: am I teaching people to use the tools, or am I teaching them how to think about when the tools fail? Those are different courses.
+
+Related: [Overbuilt Into a Noise Machine](/thoughts/overbuilt-into-a-noise-machine/)

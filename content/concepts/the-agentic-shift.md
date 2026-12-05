@@ -110,3 +110,5 @@ The Ownership And Control concept asks: who owns what? This concept asks: how do
 11. The skill audit pruned 56 skills to 34. The agentic layer needs forgetting the same way human memory does. But who decides what to forget? The pruning was a judgment call, not an algorithm. Is there a decay model for agentic infrastructure, or does it always require a human audit? (synthesis from Skill Audit Decisions, [Memory Half Life](/thoughts/memory-half-life/))
 
 ---
+
+Related: [Overbuilt Into a Noise Machine](/thoughts/overbuilt-into-a-noise-machine/)
