@@ -119,6 +119,24 @@ Marketing & AI
 <div class="engagement">
 <div class="engagement-date">Feb 2027</div>
 <div class="engagement-detail">
+<strong>NAA Advanced Marketing Summit</strong><br>
+<span class="engagement-meta">Overland Park, KS</span><br>
+Hand It Off: AI Agents for Auction Marketing Operations · 2 hr
+</div>
+</div>
+
+<div class="engagement">
+<div class="engagement-date">Feb 2027</div>
+<div class="engagement-detail">
+<strong>NAA Auction Marketing Management (AMM) Pre-Summit</strong><br>
+<span class="engagement-meta">Kansas City</span><br>
+Auction Marketing Management (AMM) · Lead Instructor
+</div>
+</div>
+
+<div class="engagement">
+<div class="engagement-date">Feb 2027</div>
+<div class="engagement-detail">
 <strong>Iowa Auctioneers Association Convention</strong><br>
 <span class="engagement-meta">Des Moines, IA</span><br>
 Auction Marketing
@@ -140,6 +158,15 @@ Auction Marketing Management (AMM) · Lead Instructor
 <strong>Ohio Auctioneers Association Conference</strong><br>
 <span class="engagement-meta">The Ohioan · Lewis Center, OH</span><br>
 Practical AI for the Auction Professional · 2 hr + Round Table
+</div>
+</div>
+
+<div class="engagement">
+<div class="engagement-date">Jan 2027</div>
+<div class="engagement-detail">
+<strong>Tranzon Leadership Meeting</strong><br>
+<span class="engagement-meta">Omni Las Colinas · Irving, TX</span><br>
+AI for Auction Leadership · Full-day workshop
 </div>
 </div>
 
