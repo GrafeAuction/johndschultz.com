@@ -17,7 +17,7 @@
   --theme: #F2F0E5;
   --entry: #FFFCF0;
   --primary: #100F0F;
-  --secondary: #575653;
+  --secondary: #474641;  /* 8.3:1 on --theme (AAA); was #575653 at 6.4:1 */
   --tertiary: #DAD8CE;
   --content: #100F0F;
   --code-block-bg: #1C1B1A;
@@ -82,7 +82,7 @@
   --theme: #100F0F;
   --entry: #1C1B1A;
   --primary: #CECDC3;
-  --secondary: #878580;
+  --secondary: #A8A69F;  /* 7.9:1 on --theme (AAA); was #878580 at 5.2:1 */
   --tertiary: #403E3C;
   --content: #DAD8CE;
   --code-block-bg: #1C1B1A;
@@ -892,9 +892,12 @@ a {
   color: var(--accent-primary);
 }
 
-/* Breadcrumbs */
-.breadcrumbs a:hover {
+/* Breadcrumbs: deep blue ties the page to the social card */
+.breadcrumbs a {
   color: var(--accent-primary);
+}
+.breadcrumbs a:hover {
+  color: var(--accent-primary-hover);
 }
 
 /* --------------------------------------------------------------------------
