@@ -47,3 +47,5 @@ The question is what that does to the auction experience. Auctions thrive on com
 - At what level does brand stop mattering? If agents are choosing, do they care about brand at all, or just ratings, price, and specs?
 - What does "trust" look like at Level 4? Right now, people barely trust recommendation algorithms. Delegation requires a different order of trust entirely.
 - Is there a Level 6 where the agent *sells* on your behalf too? Not just buying but liquidating, listing, pricing, negotiating, the full cycle?
+
+Related: [The Agentic Shift](/concepts/the-agentic-shift/)

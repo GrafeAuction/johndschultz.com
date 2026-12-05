@@ -95,3 +95,5 @@ Pick one sale and make every lot machine-legible: full description, clear catego
 
 **Is this only a problem for small firms?**  
 No, but it hits the middle hard. Large houses often have cleaner data and more engineering. Very small operators can move fast. The squeezed middle often has good reputation and weak structure, which is the worst mix when agents do the sorting.
+
+Related: [The Agentic Shift](/concepts/the-agentic-shift/)

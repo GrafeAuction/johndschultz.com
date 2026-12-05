@@ -93,4 +93,4 @@ Most businesses running high-volume marketing haven't made this shift yet. The t
 
 If you're running 20 or 50 or 200 campaigns a year and each one starts with a blank page, the question isn't whether you can do it. You clearly can. The question is whether you should.
 
-Related: [The 150-Mile Circle](/essays/the-150-mile-circle/)
+Related: [The 150-Mile Circle](/essays/the-150-mile-circle/), [The Agentic Shift](/concepts/the-agentic-shift/)
