@@ -94,7 +94,9 @@ Help people use what you know while you continue learning yourself. This session
 
 </div>
 
-## Recent & Upcoming
+## Engagements
+
+### Upcoming
 
 <div class="speaking-engagements">
 
@@ -178,6 +180,12 @@ AI for Auction Leadership · Full-day workshop
 Auction Marketing Management (AMM) · Lead Instructor
 </div>
 </div>
+
+</div>
+
+### 2026
+
+<div class="speaking-engagements">
 
 <div class="engagement">
 <div class="engagement-date">Nov 2026</div>
