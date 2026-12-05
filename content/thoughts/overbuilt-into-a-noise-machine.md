@@ -30,4 +30,4 @@ So keep it so simple my mom can use it. I love my mom, and she's in her mid-70s.
 
 I'm still working out a few things. Will the cuts hold, or will something we deleted come back to bite us? Is a written rule enough to keep the noise from growing back, when a pile of written rules is how we got here? And how does someone who never had the fast days notice the slide? My best guess is to write down on day one how long the task takes, so you have something to come back to.
 
-Related: [Guardrails After](/essays/guardrails-after/), [The Agentic Shift](/concepts/the-agentic-shift/), [Teaching What You're Still Learning](/thoughts/teaching-what-youre-still-learning/)
+Related: [Guardrails After](/essays/guardrails-after/), [The Agentic Shift](/concepts/the-agentic-shift/), [Teaching What You're Still Learning](/thoughts/teaching-what-youre-still-learning/), [Working at the Edge](/concepts/working-at-the-edge/)
