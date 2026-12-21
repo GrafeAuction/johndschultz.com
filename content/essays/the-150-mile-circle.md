@@ -100,4 +100,4 @@ Our own site tracking across eight auctions showed small past-bidder audiences m
 
 Automation has to earn its upkeep. At about 290 auctions a year, a clean split test of our geographic rule would take more than two years, and fresh code reviews kept turning up bugs in tools whose upside or read-only cadence didn't justify maintaining daily software. A quarterly manual check was the better fit.
 
-Related: [We Automated Our Entire Marketing Stack With a Single Skill](/essays/we-automated-our-entire-marketing-stack-with-a-single-skill/), [The Report That Covers You](/essays/the-report-that-covers-you/)
+Related: [We Automated Our Entire Marketing Stack With a Single Skill](/essays/we-automated-our-entire-marketing-stack-with-a-single-skill/), [The Report That Covers You](/essays/the-report-that-covers-you/), [The Stewardship of Human Attention](/essays/the-stewardship-of-human-attention/)

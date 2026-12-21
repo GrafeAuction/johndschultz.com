@@ -142,4 +142,4 @@ If we shut it off, a fellow who's paid us on time for years has to find another 
 
 What would I like the person to do differently this time? I wouldn't repeat the same message about a payment that's still processing. If the bank sends it back and there's money due, that's worth another message.
 
-Related: [Overbuilt Into a Noise Machine](/thoughts/overbuilt-into-a-noise-machine/), [The Mom Test](/thoughts/the-mom-test/)
+Related: [Overbuilt Into a Noise Machine](/thoughts/overbuilt-into-a-noise-machine/), [The Mom Test](/thoughts/the-mom-test/), [The Stewardship of Human Attention](/essays/the-stewardship-of-human-attention/)
